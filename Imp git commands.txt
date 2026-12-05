@@ -1,0 +1,49 @@
+git --version     || To cheak the git version
+
+git init          || Initialize git in a directory it tracks the changes
+
+git status        || Show the status of the changes
+
+git config --global user.name "Muhammad Hunain"     ||set the name 
+
+git add index.css        ||   Move the file from the working directory to the staging area 
+
+git commit -m "Initial website ready!!"      ||   make a commit 
+
+git log             ||  Any chages we do see by it 
+
+git log --oneline    || see just commits not unecessory information
+
+git add .            || add all files from the directory
+
+git restore --staged index.css    || move back the file from the staging area to  working directory
+
+# we can also ignore important file like the .env by creating a .ignore file with the name of the file like .env
+
+# if we make the empty directory the git does not track if we want to track that folder make the .gitkeep file in that folder
+
+
+-----------------------------------------Merging Conflicts ------------------------------------------------------
+
+when create if we commit change in same file from main and sub branch  then  the conflict occur to over come it we it make marks on that file that these change occur from main and  sub so we have to manully select which one is correct
+
+
+----------------------------------------Rebase-------------------------------------------------------------------------
+
+Instead of the merging we can make the copy of the sub branches attach to the main branch and continue to see the output without merging the new commits 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
