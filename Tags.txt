@@ -1,9 +1,0 @@
--------------------------------------------------TAGSSS--------------------------------------------------------------
-
-if you version of code or the file is completed then we commit a tag there 
-
-git tag || make the tag on that version 
-
-git tag -a v1.0 -m "My release 1"   || we can tag the version  by this command 
-
-git tag v1.1  || it  is the light weight tag 
