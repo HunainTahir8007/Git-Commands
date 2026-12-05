@@ -1,0 +1,14 @@
+---------------------------------------------BRANCHING----------------------------------------------------------
+
+git branch UI   || it creates the new branch on main branch 
+
+git branch      || to see branches
+
+git switch ui   || move to UI  name branch
+
+git merge ui    || it merges the ui branch to master or main branch
+
+git branch -d ui  || it delete the branch ui after merging it into a main branch
+
+git switch -c ui  ||  it create the branch + move to it 
+
